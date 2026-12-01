@@ -1,0 +1,30 @@
+{
+  "name": "@denheloworld/service-protos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/proto/users/user.js",
+  "types": "dist/proto/users/user.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "build": "rimraf dist && mkdirp dist && chmod +x ./build.sh && ./build.sh && tsc && cp -r src/proto ./dist/src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "mkdirp": "^3.0.1",
+    "rimraf": "^6.1.4",
+    "ts-proto": "^2.23.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.7",
+    "protobufjs": "^8.8.1"
+  }
+}
