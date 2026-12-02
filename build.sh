@@ -2,6 +2,7 @@
 set -e
 
 PLUGIN="$(npm root)/.bin/protoc-gen-ts_proto.cmd"
+shopt -s globstar
 
 protoc \
   --plugin="$PLUGIN" \
@@ -9,4 +10,4 @@ protoc \
   --ts_proto_opt=outputServices=grpc-js \
   --ts_proto_opt=esModuleInterop=true \
   -I=src/ \
-  src/proto/users/user.proto
+  src/proto/**/*.proto
