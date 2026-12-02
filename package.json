@@ -15,7 +15,7 @@
     "registry": "https://npm.pkg.github.com"
   },
   "scripts": {
-    "build": "rimraf dist && mkdirp dist && chmod +x ./build.sh && ./build.sh && tsc && cp -r src/proto ./dist/src"
+    "build": "rimraf dist && mkdirp dist && chmod +x ./build.sh && ./build.sh && tsc && mkdirp dist/src && cp -r src/proto ./dist/src"
   },
   "keywords": [],
   "author": "",
