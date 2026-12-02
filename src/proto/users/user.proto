@@ -2,12 +2,10 @@ syntax = "proto3";
 
 package user;
 
-import "google/protobuf/struct.proto";
-
 message ServiceResponse {
     int32 statusCode = 1;
     string message = 2;
-    google.protobuf.Struct data = 3;
+    Customer customer = 3;
 }
   
 message RegisterUserRequest {
