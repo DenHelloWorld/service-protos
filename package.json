@@ -1,6 +1,6 @@
 {
   "name": "@DenHelloWorld/service-protos",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "",
   "main": "dist/proto/users/user.js",
   "types": "dist/proto/users/user.d.ts",
